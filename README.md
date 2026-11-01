@@ -1,4 +1,4 @@
-# Delft University of Technology (tu-delft)
+# Delft University of Technology
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,57 +64,147 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Delft University of Technology (TU Delft) is the largest and oldest public technical university in the Netherlands, ranked #51 in the QS World University Rankings 2025. This repository catalogs TU Delft's public developer and API footprint as an [APIs.json](http://apisjson.org) provider profile. TU Delft's public API surface centers on research-data and library infrastructure — the 4TU.ResearchData REST API and OAI-PMH, the TU Delft Repository's OAI-PMH metadata, and a NetID/OAuth2 identity service — rather than a single unified developer portal.
+Delft University of Technology (TU Delft) is the oldest and largest public technical university in the Netherlands and a member of the 4TU.Federation. Its programmable footprint is narrow, and this profile states that plainly rather than padding it. TU Delft operates exactly one public, unauthenticated API: the 4TU.ResearchData repository at data.4tu.nl, which runs on djehuty, open-source repository software written by 4TU.ResearchData and Nikhef. The /v2 surface is deliberately shape-compatible with the Figshare v2 API because that was a requirement of the 2023 migration OFF Figshare — the contract is not Figshare's, and the service runs inside TU Delft's own RIPE netblock (DUNET, 131.180.0.0/16). The other genuinely institution-operated machine-readable surface is a SAML 2.0 identity provider at login.tudelft.nl, published into the SURFconext national federation and onward to eduGAIN. Beyond those two, the picture is retirement and tenancy. The general-purpose institutional API platform at api.tudelft.nl — campus, buildings, courses, schedules, study results, organisation — no longer answers on port 80 or 443, and its documentation host apidoc.tudelft.nl has no DNS record at all. The research information portal at pure.tudelft.nl / research.tudelft.nl is an Elsevier Pure tenancy whose own API documentation canonicalises to api.elsevierpure.com: TU Delft's data, Elsevier's contract. The library discovery layer is an OCLC WorldCat tenancy. No working OAI-PMH endpoint exists on any TU Delft-operated host despite third-party registry entries claiming otherwise. TU Delft publishes no OpenAPI, no llms.txt, no scope vocabulary and no API changelog.
 
-- APIs.json: https://raw.githubusercontent.com/api-evangelist/tu-delft/refs/heads/main/apis.yml
-- Run with Naftiko: https://github.com/naftiko/fleet?utm_source=api-evangelist&utm_medium=readme&utm_campaign=tu-delft-api-evangelist&utm_content=repo
+**Areas:** University · Higher Education · Education · Technical University · Research Data · Open Access · Identity Federation · Research Repository · Research Computing · 4TU.Federation · Netherlands · Europe
 
-## Type
+## Delft University of Technology on APIs.io
 
-- Index / Consumer / 3rd-Party
+Everything profiled for Delft University of Technology is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/tu-delft/](https://apis.io/providers/tu-delft/)** — or go straight to one of the APIs or properties below.
 
-## Tags
+### APIs (6)
 
-Education, Higher Education, University, Research Data, Open Access, Library, Open Data, Netherlands, Europe
+- [TU Delft SAML 2.0 Identity Provider (NetID)](https://apis.io/apis/tu-delft/identity-federation/) — TU Delft's SimpleSAMLphp identity provider — the machine-readable half of NetID. It publishes a signed SAML 2.0 EntityDescriptor with an IDPSSODescriptor…
+- [Elsevier Pure research portal (TU Delft tenancy)](https://apis.io/apis/tu-delft/pure/) — TU Delft runs an Elsevier Pure current research information system, exposed to the public as the research portal at research.tudelft.nl / pure.tudelft.nl…
+- [Delft University of Technology Account API](https://apis.io/apis/tu-delft/tu-delft-account-api/) — Token-authenticated endpoints scoped to a depositor account.
+- [Delft University of Technology Collections API](https://apis.io/apis/tu-delft/tu-delft-collections-api/) — Curated groupings of published datasets.
+- [Delft University of Technology Datasets API](https://apis.io/apis/tu-delft/tu-delft-datasets-api/) — Published datasets (called "articles" on the Figshare-compatible v2 surface).
+- [Delft University of Technology Reference API](https://apis.io/apis/tu-delft/tu-delft-reference-api/) — Controlled vocabularies — licenses, categories and depositing groups.
 
-## APIs
+### Published properties
 
-- **4TU.ResearchData API** — Public REST API (v2/v3) for the 4TU.ResearchData repository TU Delft leads. Docs: https://djehuty.4tu.nl/ — Base: https://data.4tu.nl/v2
-- **4TU.ResearchData OAI-PMH** — Metadata harvesting for datasets/software. Docs: https://djehuty.4tu.nl/
-- **TU Delft Repository (OAI-PMH)** — Institutional repository of open-access theses and research output, CC0 metadata. Docs: https://www.tudelft.nl/en/library/collections/resources-and-collections/access-academic-work-from-the-tu-delft-repository
-- **TU Delft NetID / OAuth2 SSO** — Single sign-on and OAuth2 authorization service. Docs: https://www.tudelft.nl/en/it-manuals/netid
-- **TU Delft API Platform (legacy / suspended)** — General campus/courses/education/organisation API at api.tudelft.nl, OAuth2-secured, publicly announced as being suspended. Docs: https://apidoc.tudelft.nl/
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-## Plans
+#### JSON Schema (1)
 
-- [plans/tu-delft-plans-pricing.yml](plans/tu-delft-plans-pricing.yml)
+The data models the API reads and writes.
 
-## Rate Limits
+- [4TU.ResearchData Dataset](https://apis.io/schemas/tu-delft/tu-delft-4tu-dataset/)
 
-- [rate-limits/tu-delft-rate-limits.yml](rate-limits/tu-delft-rate-limits.yml)
+#### JSON-LD (1)
 
-## FinOps
+Linked-data contexts for the provider's vocabulary.
 
-- [finops/tu-delft-finops.yml](finops/tu-delft-finops.yml)
+- [Tu Delft Context](https://apis.io/jsonld/tu-delft/tu-delft-context/)
 
-## Timestamps
+#### Examples (1)
 
-- Created: 2026-06-03
-- Modified: 2026-06-03
+Example requests and responses.
 
-## Common Properties
+- [Tu Delft 4Tu Researchdata Examples](https://apis.io/examples/tu-delft/tu-delft-4tu-researchdata-examples/)
 
-- Website: https://www.tudelft.nl/
-- GitHub: https://github.com/4TUResearchData
-- LinkedIn: https://www.linkedin.com/school/tu-delft/
-- Developer Portal: https://djehuty.4tu.nl/
-- Authentication: https://login.tudelft.nl/
-- Source Code: https://github.com/4TUResearchData/djehuty
+#### Governance rules (1)
 
-## Notes
+Spectral rulesets for the provider's contracts.
 
-Verification caveats (probed 2026-06-03): data.4tu.nl (v2/v3), djehuty.4tu.nl, repository.tudelft.nl, login.tudelft.nl and www.tudelft.nl all resolved live (HTTP 200). The legacy institutional API (api.tudelft.nl, apidoc.tudelft.nl) did not resolve from the cataloging environment (status 0) and has been publicly announced as being suspended with no new client registrations accepted; it is cataloged as legacy/gated, not as a live endpoint. The LinkedIn school page returns 999 (bot-block), which is expected. TU Delft has no single official institution-wide GitHub organization; research-data code lives under the 4TUResearchData org. No endpoints were fabricated.
+- [Delft University of Technology — 4tu rules](https://apis.io/rules/tu-delft/tu-delft-4tu-rules/)
 
-## Maintainers
+#### Security (3)
 
-- Kin Lane — kin@apievangelist.com
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Tu Delft Authentication](https://apis.io/security/tu-delft/tu-delft-authentication/)
+- [Tu Delft Domain Security](https://apis.io/security/tu-delft/tu-delft-domain-security/)
+- [Tu Delft Vulnerability Disclosure](https://apis.io/security/tu-delft/tu-delft-vulnerability-disclosure/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [Tu Delft Scopes](https://apis.io/scopes/tu-delft/tu-delft-scopes/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Tu Delft Plans Pricing](https://apis.io/plans/tu-delft/tu-delft-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Tu Delft Rate Limits](https://apis.io/rate-limits/tu-delft/tu-delft-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Tu Delft Finops](https://apis.io/finops/tu-delft/tu-delft-finops/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.tudelft.nl/)
+- [Documentation](https://djehuty.4tu.nl/)
+- [API reference](https://djehuty.4tu.nl/)
+- [Support](https://www.tudelft.nl/en/contact)
+- [Blog](https://community.data.4tu.nl/)
+- [Terms of service](https://data.4tu.nl/info/about-4turesearchdata/policies-guidelines)
+- [Privacy policy](https://www.tudelft.nl/en/privacy-statement)
+- [GitHub](https://github.com/4TUResearchData)
+
+## API Evangelist rating
+
+**Kin Score 47.6** — developing · rubric 0.25.0 · scored 2026-10-23
+
+| Facet | Score |
+|---|---|
+| Discoverability | 76.8 |
+| Contract quality | 58.7 |
+| Contract governance | 33.3 |
+| Operational transparency | 34.2 |
+| Developer ergonomics | 35.7 |
+| Access clarity | 26.3 |
+
+**Agent readiness 18.5** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | documented (partial credit) |
+| Rate Limit Signal | derived (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+
+**Regulatory alignment 48.0** — Education & Research
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/tu-delft/](https://apis.io/providers/tu-delft/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Delft University of Technology: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/tu-delft/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
