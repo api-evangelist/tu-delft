@@ -85,6 +85,12 @@ Everything profiled for Delft University of Technology is published on APIs.io r
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Delft University of Technology Agentic Access](https://apis.io/agentic-access/tu-delft/tu-delft-agentic-access/)
+
 #### JSON Schema (1)
 
 The data models the API reads and writes.
@@ -101,45 +107,46 @@ Linked-data contexts for the provider's vocabulary.
 
 Example requests and responses.
 
-- [Tu Delft 4Tu Researchdata Examples](https://apis.io/examples/tu-delft/tu-delft-4tu-researchdata-examples/)
+- [Delft University of Technology 4Tu Researchdata Examples](https://apis.io/examples/tu-delft/tu-delft-4tu-researchdata-examples/)
 
-#### Governance rules (1)
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [Delft University of Technology — 4tu rules](https://apis.io/rules/tu-delft/tu-delft-4tu-rules/)
+- [Delft University of Technology API Rules](https://apis.io/rules/tu-delft/tu-delft-rules/)
 
 #### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Tu Delft Authentication](https://apis.io/security/tu-delft/tu-delft-authentication/)
-- [Tu Delft Domain Security](https://apis.io/security/tu-delft/tu-delft-domain-security/)
-- [Tu Delft Vulnerability Disclosure](https://apis.io/security/tu-delft/tu-delft-vulnerability-disclosure/)
+- [Delft University of Technology Authentication](https://apis.io/security/tu-delft/tu-delft-authentication/)
+- [Delft University of Technology Domain Security](https://apis.io/security/tu-delft/tu-delft-domain-security/)
+- [Delft University of Technology Vulnerability Disclosure](https://apis.io/security/tu-delft/tu-delft-vulnerability-disclosure/)
 
 #### OAuth scopes (1)
 
 The permissions the API asks for.
 
-- [Tu Delft Scopes](https://apis.io/scopes/tu-delft/tu-delft-scopes/)
+- [Delft University of Technology Scopes](https://apis.io/scopes/tu-delft/tu-delft-scopes/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Tu Delft Plans Pricing](https://apis.io/plans/tu-delft/tu-delft-plans-pricing/)
+- [Delft University of Technology Plans Pricing](https://apis.io/plans/tu-delft/tu-delft-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Tu Delft Rate Limits](https://apis.io/rate-limits/tu-delft/tu-delft-rate-limits/)
+- [Delft University of Technology Rate Limits](https://apis.io/rate-limits/tu-delft/tu-delft-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Tu Delft Finops](https://apis.io/finops/tu-delft/tu-delft-finops/)
+- [Delft University of Technology Finops](https://apis.io/finops/tu-delft/tu-delft-finops/)
 
 ## Where to find this API
 
@@ -156,42 +163,47 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 47.6** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 49.7** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 76.8 |
-| Contract quality | 58.7 |
+| Contract quality | 66.5 |
 | Contract governance | 33.3 |
-| Operational transparency | 34.2 |
+| Operational transparency | 33.3 |
 | Developer ergonomics | 35.7 |
-| Access clarity | 26.3 |
+| Access clarity | 27.7 |
 
-**Agent readiness 18.5** — agent-aware
+**Agent readiness 30.8** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
 | Agentic Access | — |
-| Reversibility Documented | — |
+| Reversibility Documented | na |
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
-| Idempotency | — |
-| Error Semantics | — |
-| OpenAPI Examples | documented (partial credit) |
+| Idempotency | na |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
-| Dry Run Mode | — |
+| Dry Run Mode | na |
 | Delegated Identity | — |
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 48.0** — Education & Research
 
